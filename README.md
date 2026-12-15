@@ -15,8 +15,3 @@ Bridging AI research and engineering to build solutions that matter.
 
 [Explore more projects ↗](https://github.com/MahamMohsin?tab=repositories)
 
-## GitHub activity
-
-![Public GitHub contribution calendar drawn as a pixel-art city](assets/contribution-city.svg)
-
-![Animated pixel fish swimming past the public contribution calendar](assets/contribution-tank.svg)
