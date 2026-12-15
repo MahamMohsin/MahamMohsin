@@ -10,7 +10,7 @@ Bridging AI research and engineering to build solutions that matter.
 
 | | |
 | --- | --- |
-| <img src="assets/relief.svg" alt="" width="320"><br>**[Relief Claim Assist](https://github.com/MahamMohsin/relief-claim-assist)**<br>A bilingual, offline-friendly prototype for emergency cash relief claims and payout verification.<br><sub>TypeScript · PWA</sub> | <img src="assets/ecom.svg" alt="" width="320"><br>**[EcomAgent](https://github.com/MahamMohsin/EcomAgent)**<br>Two agents draft orders and flag fulfillment risks. The offline demo runs without an API key.<br><sub>Node.js · LangGraph · SQLite</sub> |
+| <img src="assets/relief.svg" alt="" width="320"><br>**[Relief Claim Assist](https://github.com/MahamMohsin/relief-claim-assist)**<br>A bilingual, offline-friendly project for emergency cash relief claims and payout verification.<br><sub>TypeScript · PWA</sub> | <img src="assets/ecom.svg" alt="" width="320"><br>**[EcomAgent](https://github.com/MahamMohsin/EcomAgent)**<br>Two agents draft orders and flag fulfillment risks. The offline demo runs without an API key.<br><sub>Node.js · LangGraph · SQLite</sub> |
 | <img src="assets/emofocus.svg" alt="" width="320"><br>**[EmoFocus](https://github.com/MahamMohsin/EmoFocus)**<br>A local ResNet-50 model classifies webcam expressions and estimates engagement during study sessions.<br><sub>Python · ResNet-50</sub> | <img src="assets/fems.svg" alt="" width="320"><br>**[FEMS](https://github.com/MahamMohsin/FEMS)**<br>Campus diners preorder meals and cafeteria vendors manage pickup orders.<br><sub>React · Flask · PostgreSQL</sub> |
 
 [Explore more projects ↗](https://github.com/MahamMohsin?tab=repositories)
